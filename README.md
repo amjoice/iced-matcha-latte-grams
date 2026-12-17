@@ -1,12 +1,9 @@
 # Iced Matcha Latte in Grams
 
-![make.fun bounty](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/amjoice/iced-matcha-latte-grams/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/amjoice/iced-matcha-latte-grams/reward.svg)
+A precise, cafe-balanced iced matcha latte recipe, every ingredient weighed in grams.
 
-Entry for the make.fun bounty "The Perfect Iced Matcha Latte in Grams":
-https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0
+[![make.fun](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/amjoice/iced-matcha-latte-grams/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/amjoice/iced-matcha-latte-grams/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
 
-`main.py` (Python standard library only) writes one short iced matcha latte
-recipe, in grams, to `/output/entry.txt`: ceremonial matcha, water, milk and
-honey quantities, whisking and layering steps, and one temperature tip.
+Run `python3 main.py` to write the recipe to `/output/entry.txt`.
